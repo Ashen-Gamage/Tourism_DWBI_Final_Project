@@ -1,0 +1,72 @@
+{
+  "script": "04_Transform_Bookings.sql",
+  "started_at_utc": "2026-10-04T05:36:34.943406+00:00",
+  "finished_at_utc": "2026-10-04T05:36:47.954758+00:00",
+  "client": "Microsoft sqlcmd",
+  "actual_execution": true,
+  "status": "PASS",
+  "database_results": {
+    "TransformedRows": 119390,
+    "AcceptedRows": 119390,
+    "RejectedRows": 0,
+    "ValueEligibleBookings": 118560,
+    "MissingChildren": 4,
+    "ZeroGuests": 180,
+    "ZeroNights": 715,
+    "NegativeADR": 1,
+    "HighADR": 1,
+    "UnknownOrigin": 488,
+    "Sample": [
+      {
+        "SourceRow": 1,
+        "ArrivalDate": "2015-07-01",
+        "InferredBookingDate": "2014-07-24",
+        "StayNights": 0,
+        "ADRCents": 0,
+        "GuestInstances": 2,
+        "IsValueEligible": 0,
+        "EstimatedValueCents": null
+      },
+      {
+        "SourceRow": 2,
+        "ArrivalDate": "2015-07-01",
+        "InferredBookingDate": "2013-06-24",
+        "StayNights": 0,
+        "ADRCents": 0,
+        "GuestInstances": 2,
+        "IsValueEligible": 0,
+        "EstimatedValueCents": null
+      },
+      {
+        "SourceRow": 3,
+        "ArrivalDate": "2015-07-01",
+        "InferredBookingDate": "2015-06-24",
+        "StayNights": 1,
+        "ADRCents": 7500,
+        "GuestInstances": 1,
+        "IsValueEligible": 1,
+        "EstimatedValueCents": 7500
+      },
+      {
+        "SourceRow": 4,
+        "ArrivalDate": "2015-07-01",
+        "InferredBookingDate": "2015-06-18",
+        "StayNights": 1,
+        "ADRCents": 7500,
+        "GuestInstances": 1,
+        "IsValueEligible": 1,
+        "EstimatedValueCents": 7500
+      },
+      {
+        "SourceRow": 5,
+        "ArrivalDate": "2015-07-01",
+        "InferredBookingDate": "2015-06-17",
+        "StayNights": 2,
+        "ADRCents": 9800,
+        "GuestInstances": 2,
+        "IsValueEligible": 1,
+        "EstimatedValueCents": 19600
+      }
+    ]
+  }
+}

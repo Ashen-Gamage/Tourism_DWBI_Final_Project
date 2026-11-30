@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1000" height="520" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1000" height="520"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-520)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="20" y="482" style="font-family: Helvetica-Bold; font-size: 26px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,964) scale(1,-1)">Monthly booking demand by hotel</text>
+			<g transform="">
+				<g transform="">
+					<g transform="">
+						<path d="M 90,95 L 940,95 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 90,95 L 90,90 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 260,95 L 260,90 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 464,95 L 464,90 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 668,95 L 668,90 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 940,95 L 940,90 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,90,90)">
+							<text x="-28.3305" y="-17.0" style="font-family: Times-Roman; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-34) scale(1,-1)">2015-07</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,260,90)">
+							<text x="-28.3305" y="-17.0" style="font-family: Times-Roman; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-34) scale(1,-1)">2015-12</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,464,90)">
+							<text x="-28.3305" y="-17.0" style="font-family: Times-Roman; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-34) scale(1,-1)">2016-06</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,668,90)">
+							<text x="-28.3305" y="-17.0" style="font-family: Times-Roman; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-34) scale(1,-1)">2016-12</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,940,90)">
+							<text x="-28.3305" y="-17.0" style="font-family: Times-Roman; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-34) scale(1,-1)">2017-08</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 90,95 L 90,425 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 90,95 L 85,95 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 90,177.5 L 85,177.5 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 90,260 L 85,260 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 90,342.5 L 85,342.5 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 90,425 L 85,425 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,85,95)">
+							<text x="-8.5" y="-6.800000000000001" style="font-family: Times-Roman; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-13) scale(1,-1)">0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,85,177.5)">
+							<text x="-34.0" y="-6.800000000000001" style="font-family: Times-Roman; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-13) scale(1,-1)">1500</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,85,260)">
+							<text x="-34.0" y="-6.800000000000001" style="font-family: Times-Roman; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-13) scale(1,-1)">3000</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,85,342.5)">
+							<text x="-34.0" y="-6.800000000000001" style="font-family: Times-Roman; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-13) scale(1,-1)">4500</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,85,425)">
+							<text x="-34.0" y="-6.800000000000001" style="font-family: Times-Roman; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-13) scale(1,-1)">6000</text>
+						</g>
+					</g>
+				</g>
+				<path d="M 90,177.5 L 940,177.5 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 90,260 L 940,260 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 90,342.5 L 940,342.5 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 90,425 L 940,425 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<g transform="">
+					<polyline points="90 171.89, 124 231.4, 158 289.095, 192 281.23, 226 162.925, 260 185.97, 294 170.02, 328 225.405, 362 262.53, 396 290.855, 430 297.18, 464 310.765, 498 267.205, 532 280.79, 566 307.905, 600 327.045, 634 266.71, 668 231.29, 702 225.46, 736 237.67, 770 282.66, 804 310.545, 838 345.58, 872 313.405, 906 290.745, 940 266.875" style="stroke: rgb(3%,49%,54%); stroke-linecap: round; stroke-width: 3; fill: None; fill-rule: evenodd;"/>
+					<polyline points="90 170.79, 124 172.495, 158 182.175, 192 181.405, 226 155.775, 260 164.63, 294 143.62, 328 178.6, 362 192.79, 396 197.685, 430 194.11, 464 170.295, 498 174.255, 532 187.675, 566 178.765, 600 204.12, 634 168.26, 668 171.01, 702 166.995, 736 182.065, 770 180.69, 804 190.81, 838 191.635, 872 187.18, 906 191.47, 940 194" style="stroke: rgb(21%,38%,64%); stroke-linecap: round; stroke-width: 3; fill: None; fill-rule: evenodd;"/>
+				</g>
+			</g>
+			<text x="90" y="447" style="font-family: Helvetica-Bold; font-size: 18px;fill: rgb(3%,49%,54%); stroke:none;" transform="translate(0,894) scale(1,-1)">City Hotel</text>
+			<text x="275" y="447" style="font-family: Helvetica-Bold; font-size: 18px;fill: rgb(21%,38%,64%); stroke:none;" transform="translate(0,894) scale(1,-1)">Resort Hotel</text>
+			<text x="90" y="35" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,70) scale(1,-1)">Arrival month · 2015 and 2017 are partial years</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,103 @@
+{
+  "script": "06_Load_Fact.sql",
+  "started_at_utc": "2026-10-04T05:40:59.079889+00:00",
+  "finished_at_utc": "2026-10-04T05:41:05.511256+00:00",
+  "client": "Microsoft sqlcmd",
+  "actual_execution": true,
+  "status": "PASS",
+  "database_results": {
+    "BookingFacts": 119390,
+    "CancelledBookings": 44224,
+    "CompletedBookings": 75166,
+    "StayNights": 409257,
+    "CompletedValueCents": 2598697603,
+    "QualityIssueRows": 1463,
+    "Sample": [
+      {
+        "BookingKey": 1,
+        "SourceRow": 1,
+        "HotelKey": 2,
+        "OriginKey": 136,
+        "ChannelKey": 10,
+        "StayNights": 0,
+        "ADRCents": 0,
+        "CompletedValueCents": 0,
+        "HasQualityFlag": 1
+      },
+      {
+        "BookingKey": 2,
+        "SourceRow": 2,
+        "HotelKey": 2,
+        "OriginKey": 136,
+        "ChannelKey": 10,
+        "StayNights": 0,
+        "ADRCents": 0,
+        "CompletedValueCents": 0,
+        "HasQualityFlag": 1
+      },
+      {
+        "BookingKey": 3,
+        "SourceRow": 3,
+        "HotelKey": 2,
+        "OriginKey": 60,
+        "ChannelKey": 10,
+        "StayNights": 1,
+        "ADRCents": 7500,
+        "CompletedValueCents": 7500,
+        "HasQualityFlag": 0
+      },
+      {
+        "BookingKey": 4,
+        "SourceRow": 4,
+        "HotelKey": 2,
+        "OriginKey": 60,
+        "ChannelKey": 6,
+        "StayNights": 1,
+        "ADRCents": 7500,
+        "CompletedValueCents": 7500,
+        "HasQualityFlag": 0
+      },
+      {
+        "BookingKey": 5,
+        "SourceRow": 5,
+        "HotelKey": 2,
+        "OriginKey": 60,
+        "ChannelKey": 24,
+        "StayNights": 2,
+        "ADRCents": 9800,
+        "CompletedValueCents": 19600,
+        "HasQualityFlag": 0
+      }
+    ],
+    "QualityIssues": [
+      {
+        "IssueCode": "HighADR",
+        "IssueRows": 1
+      },
+      {
+        "IssueCode": "MissingChildren",
+        "IssueRows": 4
+      },
+      {
+        "IssueCode": "NegativeADR",
+        "IssueRows": 1
+      },
+      {
+        "IssueCode": "UnknownOrigin",
+        "IssueRows": 488
+      },
+      {
+        "IssueCode": "UnmappedOrigin",
+        "IssueRows": 74
+      },
+      {
+        "IssueCode": "ZeroGuests",
+        "IssueRows": 180
+      },
+      {
+        "IssueCode": "ZeroNights",
+        "IssueRows": 715
+      }
+    ]
+  }
+}

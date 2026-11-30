@@ -1,0 +1,33 @@
+{
+  "retrieved_date": "2026-09-27",
+  "booking_arrival_start": "2015-07-01",
+  "booking_arrival_end": "2017-08-31",
+  "sources": [
+    {
+      "path": "01_Raw_Data/hotels.csv",
+      "format": "CSV",
+      "rows": 119390,
+      "columns": 32,
+      "url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2020/2020-02-11/hotels.csv",
+      "citation": "Antonio, Almeida and Nunes (2019), Hotel booking demand datasets. doi:10.1016/j.dib.2018.11.126",
+      "sha256": "7c2ae42a7353905ea136e5c2287f17c92c5435826598bfbb8491c6f0c7b1fc06"
+    },
+    {
+      "path": "02_External_Source/worldbank_countries.json",
+      "format": "JSON API response",
+      "rows": 295,
+      "lookup_members": 217,
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "sha256": "d29d57f8adf954c5e2a1520a02fb2c7b45575d8db3bd327a9dff47d66914231c",
+      "note": "Current labels applied to historical source codes; 78 aggregate records excluded from lookup."
+    },
+    {
+      "path": "02_External_Source/hotel_reference.json",
+      "format": "Curated JSON",
+      "rows": 2,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6297060/",
+      "sha256": "afb33ed7d326c9310f96e8f56690fab46ce5e67dce92de53415f1e1b8deefefb",
+      "note": "Derived mapping based on source paper; not an independent operational source."
+    }
+  ]
+}

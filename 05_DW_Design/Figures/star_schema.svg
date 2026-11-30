@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1000" height="680" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 680" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1000" height="680"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-680)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="345" y="225" width="310" height="220" rx="7" ry="7" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,98%); fill-rule: evenodd;"/>
+			<text x="363" y="414" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,828) scale(1,-1)">FactBooking</text>
+			<text x="363" y="386" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,772) scale(1,-1)">One source booking row</text>
+			<text x="363" y="361" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,722) scale(1,-1)">Arrival and other date keys</text>
+			<text x="363" y="336" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,672) scale(1,-1)">Hotel · origin · channel keys</text>
+			<text x="363" y="311" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,622) scale(1,-1)">Counts · nights · lead time</text>
+			<text x="363" y="286" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,572) scale(1,-1)">Value proxy and quality flags</text>
+			<rect x="345" y="545" width="310" height="105" rx="7" ry="7" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,98%); fill-rule: evenodd;"/>
+			<text x="363" y="619" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,1238) scale(1,-1)">DimDate</text>
+			<text x="363" y="591" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,1182) scale(1,-1)">Calendar hierarchy</text>
+			<text x="363" y="566" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,1132) scale(1,-1)">Arrival, status and inferred roles</text>
+			<rect x="10" y="420" width="300" height="105" rx="7" ry="7" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,98%); fill-rule: evenodd;"/>
+			<text x="28" y="494" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,988) scale(1,-1)">DimHotel</text>
+			<text x="28" y="466" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,932) scale(1,-1)">2 anonymous hotel operations</text>
+			<text x="28" y="441" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,882) scale(1,-1)">Type and destination context</text>
+			<rect x="690" y="420" width="300" height="105" rx="7" ry="7" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,98%); fill-rule: evenodd;"/>
+			<text x="708" y="494" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,988) scale(1,-1)">DimGuestOrigin</text>
+			<text x="708" y="466" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,932) scale(1,-1)">Source code and country name</text>
+			<text x="708" y="441" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,882) scale(1,-1)">World Bank region and match</text>
+			<rect x="10" y="250" width="300" height="105" rx="7" ry="7" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,98%); fill-rule: evenodd;"/>
+			<text x="28" y="324" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,648) scale(1,-1)">DimGuestProfile</text>
+			<text x="28" y="296" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,592) scale(1,-1)">Customer type</text>
+			<text x="28" y="271" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,542) scale(1,-1)">Repeat booking indicator</text>
+			<rect x="690" y="250" width="300" height="105" rx="7" ry="7" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,98%); fill-rule: evenodd;"/>
+			<text x="708" y="324" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,648) scale(1,-1)">DimBookingChannel</text>
+			<text x="708" y="296" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,592) scale(1,-1)">Market segment</text>
+			<text x="708" y="271" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,542) scale(1,-1)">Distribution channel</text>
+			<rect x="10" y="80" width="300" height="105" rx="7" ry="7" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,98%); fill-rule: evenodd;"/>
+			<text x="28" y="154" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,308) scale(1,-1)">DimReservationStatus</text>
+			<text x="28" y="126" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,252) scale(1,-1)">Completed · cancelled</text>
+			<text x="28" y="101" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,202) scale(1,-1)">No-show</text>
+			<rect x="690" y="80" width="300" height="105" rx="7" ry="7" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,98%); fill-rule: evenodd;"/>
+			<text x="708" y="154" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,308) scale(1,-1)">DimLeadTime</text>
+			<text x="708" y="126" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,252) scale(1,-1)">Six lead-time bands</text>
+			<text x="708" y="101" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,202) scale(1,-1)">Ordered from 0 to 366+ days</text>
+			<path d="M 500,545 L 500,445 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<polygon points="500 445, 503.8354 452.0207, 496.1646 452.0207" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 310,455 L 345,405 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<polygon points="345 405, 344.116 412.951, 337.8318 408.5521" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 690,455 L 655,405 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<polygon points="655 405, 662.1682 408.5521, 655.884 412.951" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 310,305 L 345,305 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<polygon points="345 305, 337.9793 308.8354, 337.9793 301.1646" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 690,305 L 655,305 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<polygon points="655 305, 662.0207 301.1646, 662.0207 308.8354" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 310,135 L 345,250 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<polygon points="345 250, 339.2866 244.4002, 346.6251 242.1668" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<path d="M 690,135 L 655,250 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 2.5;"/>
+			<polygon points="655 250, 653.3749 242.1668, 660.7134 244.4002" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="230.24399999999997" y="28" style="font-family: Helvetica; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,56) scale(1,-1)">Dimension keys are unique; all fact foreign keys are enforced in SQLite.</text>
+		</g>
+	</g>
+</svg>

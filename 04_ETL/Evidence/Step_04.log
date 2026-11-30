@@ -1,0 +1,53 @@
+Changed database context to 'TourismDWBI_SQL'.
+EvidenceStep                        ExtractedRows        TransformedRows      AcceptedRows         RejectedRows         TransformationRule                                                          
+----------------------------------- -------------------- -------------------- -------------------- -------------------- ----------------------------------------------------------------------------
+04C - transformation reconciliation               119390               119390               119390                    0 Repeated source observations are retained; missing children are not imputed.
+EvidenceStep                 MissingChildren      ZeroGuests           ZeroNights           NegativeADR          HighADR              UnknownOrigin        FlaggedValidBookings
+---------------------------- -------------------- -------------------- -------------------- -------------------- -------------------- -------------------- --------------------
+04C - retained quality flags                    4                  180                  715                    1                    1                  488                 1304
+EvidenceStep             SourceRow   HotelLabel                                                                                           ArrivalDate      InferredBookingDate StatusDate       LeadTimeDays Adults      Chi
+ldren    Babies      StayNights  GuestInstances ADRCents             IsValueEligible EstimatedValueCents  CompletedValueCents  CountryCode                                                                                  
+        AgentCode                                                                                            CompanyCode                                                                                          IsValid
+------------------------ ----------- ---------------------------------------------------------------------------------------------------- ---------------- ------------------- ---------------- ------------ ----------- ---
+-------- ----------- ----------- -------------- -------------------- --------------- -------------------- -------------------- ---------------------------------------------------------------------------------------------
+------- ---------------------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------------------------- -------
+04C - transformed sample           1 Resort Hotel                                                                                               2015-07-01          2014-07-24       2015-07-01          342           2    
+       0           0           0              2                    0               0                 NULL                    0 PRT                                                                                          
+        Not applicable                                                                                       Not applicable                                                                                             1
+04C - transformed sample           2 Resort Hotel                                                                                               2015-07-01          2013-06-24       2015-07-01          737           2    
+       0           0           0              2                    0               0                 NULL                    0 PRT                                                                                          
+        Not applicable                                                                                       Not applicable                                                                                             1
+04C - transformed sample           3 Resort Hotel                                                                                               2015-07-01          2015-06-24       2015-07-02            7           1    
+       0           0           1              1                 7500               1                 7500                 7500 GBR                                                                                          
+        Not applicable                                                                                       Not applicable                                                                                             1
+04C - transformed sample           4 Resort Hotel                                                                                               2015-07-01          2015-06-18       2015-07-02           13           1    
+       0           0           1              1                 7500               1                 7500                 7500 GBR                                                                                          
+        304                                                                                                  Not applicable                                                                                             1
+04C - transformed sample           5 Resort Hotel                                                                                               2015-07-01          2015-06-17       2015-07-03           14           2    
+       0           0           2              2                 9800               1                19600                19600 GBR                                                                                          
+        240                                                                                                  Not applicable                                                                                             1
+04C - transformed sample           6 Resort Hotel                                                                                               2015-07-01          2015-06-17       2015-07-03           14           2    
+       0           0           2              2                 9800               1                19600                19600 GBR                                                                                          
+        240                                                                                                  Not applicable                                                                                             1
+04C - transformed sample           7 Resort Hotel                                                                                               2015-07-01          2015-07-01       2015-07-03            0           2    
+       0           0           2              2                10700               1                21400                21400 PRT                                                                                          
+        Not applicable                                                                                       Not applicable                                                                                             1
+04C - transformed sample           8 Resort Hotel                                                                                               2015-07-01          2015-06-22       2015-07-03            9           2    
+       0           0           2              2                10300               1                20600                20600 PRT                                                                                          
+        303                                                                                                  Not applicable                                                                                             1
+04C - transformed sample           9 Resort Hotel                                                                                               2015-07-01          2015-04-07       2015-05-06           85           2    
+       0           0           3              2                 8200               1                24600                    0 PRT                                                                                          
+        240                                                                                                  Not applicable                                                                                             1
+04C - transformed sample          10 Resort Hotel                                                                                               2015-07-01          2015-04-17       2015-04-22           75           2    
+       0           0           3              2                10550               1                31650                    0 PRT                                                                                          
+        15                                                                                                   Not applicable                                                                                             1
+EvidenceStep                     AcceptedRows         CompletedBookings    CancelledBookings    BookedStayNights     ValueEligibleBookings EstimatedValueCents  CompletedValueCents  EligibleFormulaViolations IneligibleVal
+ueViolations
+-------------------------------- -------------------- -------------------- -------------------- -------------------- --------------------- -------------------- -------------------- ------------------------- -------------
+------------
+04C - value calculation evidence               119390                75166                44224               409257                118560           4271360565           2598697603                         0              
+           0
+EvidenceStep                           SourceRow   Reason                                                                                                                                                                   
+                                                                                       
+-------------------------------------- ----------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------

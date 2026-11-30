@@ -1,0 +1,69 @@
+{
+  "script": "02_Extract_Sources.sql",
+  "started_at_utc": "2026-10-04T05:33:26.640356+00:00",
+  "finished_at_utc": "2026-10-04T05:33:34.883553+00:00",
+  "client": "Microsoft sqlcmd",
+  "actual_execution": true,
+  "status": "PASS",
+  "database_results": {
+    "RawCSVRows": 119390,
+    "StagedBookings": 119390,
+    "CountryJSONMembers": 295,
+    "CountryLookupRows": 217,
+    "HotelMappings": 2,
+    "Sample": [
+      {
+        "SourceRow": 1,
+        "hotel": "Resort Hotel",
+        "ArrivalYear": "2015",
+        "ArrivalMonth": "July",
+        "ADR": "0",
+        "Outcome": "Check-Out"
+      },
+      {
+        "SourceRow": 2,
+        "hotel": "Resort Hotel",
+        "ArrivalYear": "2015",
+        "ArrivalMonth": "July",
+        "ADR": "0",
+        "Outcome": "Check-Out"
+      },
+      {
+        "SourceRow": 3,
+        "hotel": "Resort Hotel",
+        "ArrivalYear": "2015",
+        "ArrivalMonth": "July",
+        "ADR": "75",
+        "Outcome": "Check-Out"
+      },
+      {
+        "SourceRow": 4,
+        "hotel": "Resort Hotel",
+        "ArrivalYear": "2015",
+        "ArrivalMonth": "July",
+        "ADR": "75",
+        "Outcome": "Check-Out"
+      },
+      {
+        "SourceRow": 5,
+        "hotel": "Resort Hotel",
+        "ArrivalYear": "2015",
+        "ArrivalMonth": "July",
+        "ADR": "98",
+        "Outcome": "Check-Out"
+      }
+    ],
+    "Provenance": [
+      {
+        "SourceName": "Hotel reference",
+        "SHA256": "afb33ed7d326c9310f96e8f56690fab46ce5e67dce92de53415f1e1b8deefefb",
+        "SourceRows": 2
+      },
+      {
+        "SourceName": "World Bank country metadata",
+        "SHA256": "d29d57f8adf954c5e2a1520a02fb2c7b45575d8db3bd327a9dff47d66914231c",
+        "SourceRows": 295
+      }
+    ]
+  }
+}

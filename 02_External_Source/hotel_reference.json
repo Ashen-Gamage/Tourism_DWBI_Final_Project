@@ -1,0 +1,27 @@
+{
+  "provenance": "Curated project metadata derived from Antonio, de Almeida and Nunes, Hotel booking demand datasets. Not an independent operational source.",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6297060/",
+  "review_status": "Source documentation checked; mapping validated against the supplied booking CSV with zero unmapped hotel rows.",
+  "hotels": [
+    {
+      "source_hotel_label": "Resort Hotel",
+      "anonymous_hotel_code": "H1",
+      "hotel_type": "Resort",
+      "country": "Portugal",
+      "location_context": "Algarve",
+      "location_precision": "Region only",
+      "hotel_name": null,
+      "hotel_coordinates": null
+    },
+    {
+      "source_hotel_label": "City Hotel",
+      "anonymous_hotel_code": "H2",
+      "hotel_type": "City",
+      "country": "Portugal",
+      "location_context": "Lisbon",
+      "location_precision": "City only",
+      "hotel_name": null,
+      "hotel_coordinates": null
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1280" viewBox="0 0 2400 1280">
+<rect width="2400" height="1280" fill="white"/>
+<text x="1200" y="55" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="64" font-weight="700" fill="#17242F">SQL Server tourism analytics architecture</text>
+<rect x="50" y="155" width="710" height="370" rx="16" fill="#F1F6F9" stroke="#CBD5DC" stroke-width="4"/>
+<circle cx="112" cy="217" r="34" fill="#245273"/>
+<text x="112" y="218" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="white">1</text>
+<text x="405" y="285" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="53" font-weight="700" fill="#17242F">Source snapshots</text>
+<text x="405" y="360" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Booking CSV</text>
+<text x="405" y="419" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Country metadata JSON</text>
+<text x="405" y="478" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Hotel reference JSON</text>
+<rect x="845" y="155" width="710" height="370" rx="16" fill="#F1F6F9" stroke="#CBD5DC" stroke-width="4"/>
+<circle cx="907" cy="217" r="34" fill="#245273"/>
+<text x="907" y="218" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="white">2</text>
+<text x="1200" y="285" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="53" font-weight="700" fill="#17242F">Extract with T-SQL</text>
+<text x="1200" y="360" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Bulk CSV and JSON import</text>
+<text x="1200" y="419" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Raw and staging records</text>
+<text x="1200" y="478" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Source row and snapshot lineage</text>
+<rect x="1640" y="155" width="710" height="370" rx="16" fill="#F1F6F9" stroke="#CBD5DC" stroke-width="4"/>
+<circle cx="1702" cy="217" r="34" fill="#245273"/>
+<text x="1702" y="218" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="white">3</text>
+<text x="1995" y="285" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="53" font-weight="700" fill="#17242F">Transform with T-SQL</text>
+<text x="1995" y="360" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Safe numeric and date conversion</text>
+<text x="1995" y="419" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Acceptance and quality rules</text>
+<text x="1995" y="478" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Typed fields and value eligibility</text>
+<rect x="1640" y="640" width="710" height="370" rx="16" fill="#F1F6F9" stroke="#CBD5DC" stroke-width="4"/>
+<circle cx="1702" cy="702" r="34" fill="#245273"/>
+<text x="1702" y="703" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="white">4</text>
+<text x="1995" y="770" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="53" font-weight="700" fill="#17242F">Load with T-SQL</text>
+<text x="1995" y="845" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Seven dimension tables</text>
+<text x="1995" y="904" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Booking fact and quality records</text>
+<text x="1995" y="963" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Enforced keys and constraints</text>
+<rect x="845" y="640" width="710" height="370" rx="16" fill="#F1F6F9" stroke="#CBD5DC" stroke-width="4"/>
+<circle cx="907" cy="702" r="34" fill="#245273"/>
+<text x="907" y="703" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="white">5</text>
+<text x="1200" y="770" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="53" font-weight="700" fill="#17242F">Build marts and views</text>
+<text x="1200" y="845" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Booking detail view</text>
+<text x="1200" y="904" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Monthly revenue/reservations mart</text>
+<text x="1200" y="963" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Joined analytical view</text>
+<rect x="50" y="640" width="710" height="370" rx="16" fill="#F1F6F9" stroke="#CBD5DC" stroke-width="4"/>
+<circle cx="112" cy="702" r="34" fill="#245273"/>
+<text x="112" y="703" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="white">6</text>
+<text x="405" y="770" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="53" font-weight="700" fill="#17242F">Power BI report</text>
+<text x="405" y="845" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">SQL Server Import connector</text>
+<text x="405" y="904" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">Detailed mart and seven dimensions</text>
+<text x="405" y="963" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">DAX measures and report visuals</text>
+<line x1="771" y1="340" x2="830" y2="340" stroke="#245273" stroke-width="11"/>
+<polygon points="830,340 799,317 799,363" fill="#245273"/>
+<line x1="1566" y1="340" x2="1625" y2="340" stroke="#245273" stroke-width="11"/>
+<polygon points="1625,340 1594,317 1594,363" fill="#245273"/>
+<line x1="1995" y1="538" x2="1995" y2="622" stroke="#245273" stroke-width="11"/>
+<polygon points="1995,622 1972,591 2018,591" fill="#245273"/>
+<line x1="1628" y1="825" x2="1570" y2="825" stroke="#245273" stroke-width="11"/>
+<polygon points="1570,825 1601,802 1601,848" fill="#245273"/>
+<line x1="833" y1="825" x2="775" y2="825" stroke="#245273" stroke-width="11"/>
+<polygon points="775,825 806,802 806,848" fill="#245273"/>
+<text x="1200" y="1100" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">SQL controls  Source lineage, quality flags, 66 comparisons and a native backup</text>
+<text x="1200" y="1180" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="42" font-weight="400" fill="#17242F">ETL executes in SQL Server; report calculations and visuals execute in Power BI.</text>
+</svg>

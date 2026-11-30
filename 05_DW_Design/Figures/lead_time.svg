@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1000" height="550" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 550" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1000" height="550"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-550)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="20" y="515" style="font-family: Helvetica-Bold; font-size: 26px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,1030) scale(1,-1)">Cancellation rate rises with booking lead time</text>
+			<g transform="">
+				<g transform="">
+					<rect x="300.0" y="69.25" width="515.9227500000001" height="45.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+					<rect x="300.0" y="136.75" width="422.83674999999994" height="45.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+					<rect x="300.0" y="204.25" width="340.91756250000003" height="45.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+					<rect x="300.0" y="271.75" width="287.45029999999997" height="45.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+					<rect x="300.0" y="339.25" width="212.46223750000001" height="45.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+					<rect x="300.0" y="406.75" width="73.44628750000004" height="45.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,820.92275,91.75)">
+							<text x="0.0" y="-6.800000000000001" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,-13) scale(1,-1)">67.7%</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,727.83675,159.25)">
+							<text x="0.0" y="-6.800000000000001" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,-13) scale(1,-1)">55.5%</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,645.917563,226.75)">
+							<text x="0.0" y="-6.800000000000001" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,-13) scale(1,-1)">44.7%</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,592.4503,294.25)">
+							<text x="0.0" y="-6.800000000000001" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,-13) scale(1,-1)">37.7%</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,517.462238,361.75)">
+							<text x="0.0" y="-6.800000000000001" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,-13) scale(1,-1)">27.9%</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,378.446288,429.25)">
+							<text x="0.0" y="-6.800000000000001" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,-13) scale(1,-1)">9.6%</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 300,58 L 300,463 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 300,58 L 295,58 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 300,125.5 L 295,125.5 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 300,193 L 295,193 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 300,260.5 L 295,260.5 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 300,328 L 295,328 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 300,395.5 L 295,395.5 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 300,463 L 295,463 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,295,91.75)">
+							<text x="-83.55600000000001" y="-7.200000000000001" style="font-family: Helvetica; font-size: 18px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">366+ days</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,295,159.25)">
+							<text x="-109.062" y="-7.200000000000001" style="font-family: Helvetica; font-size: 18px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">181-365 days</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,295,226.75)">
+							<text x="-99.054" y="-7.200000000000001" style="font-family: Helvetica; font-size: 18px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">91-180 days</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,295,294.25)">
+							<text x="-89.046" y="-7.200000000000001" style="font-family: Helvetica; font-size: 18px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">31-90 days</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,295,361.75)">
+							<text x="-79.038" y="-7.200000000000001" style="font-family: Helvetica; font-size: 18px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">8-30 days</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,295,429.25)">
+							<text x="-69.03" y="-7.200000000000001" style="font-family: Helvetica; font-size: 18px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">0-7 days</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 300,58 L 910,58 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 300,58 L 300,53 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 422,58 L 422,53 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 544,58 L 544,53 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 666,58 L 666,53 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 788,58 L 788,53 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 910,58 L 910,53 Z" style="stroke: rgb(85%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,300,53)">
+							<text x="-4.0" y="-16.0" style="font-family: Times-Roman; font-size: 16px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-32) scale(1,-1)">0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,422,53)">
+							<text x="-8.0" y="-16.0" style="font-family: Times-Roman; font-size: 16px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-32) scale(1,-1)">16</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,544,53)">
+							<text x="-8.0" y="-16.0" style="font-family: Times-Roman; font-size: 16px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-32) scale(1,-1)">32</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,666,53)">
+							<text x="-8.0" y="-16.0" style="font-family: Times-Roman; font-size: 16px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-32) scale(1,-1)">48</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,788,53)">
+							<text x="-8.0" y="-16.0" style="font-family: Times-Roman; font-size: 16px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-32) scale(1,-1)">64</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,910,53)">
+							<text x="-8.0" y="-16.0" style="font-family: Times-Roman; font-size: 16px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-32) scale(1,-1)">80</text>
+						</g>
+					</g>
+				</g>
+			</g>
+			<text x="300" y="18" style="font-family: Helvetica; font-size: 16px;fill: rgb(9%,14%,23%); stroke:none;" transform="translate(0,36) scale(1,-1)">Cancellation flag includes no-shows</text>
+		</g>
+	</g>
+</svg>

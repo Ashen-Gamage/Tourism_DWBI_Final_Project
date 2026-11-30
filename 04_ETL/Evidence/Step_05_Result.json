@@ -1,0 +1,79 @@
+{
+  "script": "05_Load_Dimensions.sql",
+  "started_at_utc": "2026-10-04T05:40:58.447537+00:00",
+  "finished_at_utc": "2026-10-04T05:40:59.051367+00:00",
+  "client": "Microsoft sqlcmd",
+  "actual_execution": true,
+  "status": "PASS",
+  "database_results": {
+    "DimensionCounts": [
+      {
+        "Dimension": "DimDate",
+        "Rows": 1544
+      },
+      {
+        "Dimension": "DimHotel",
+        "Rows": 2
+      },
+      {
+        "Dimension": "DimGuestOrigin",
+        "Rows": 178
+      },
+      {
+        "Dimension": "DimGuestProfile",
+        "Rows": 8
+      },
+      {
+        "Dimension": "DimBookingChannel",
+        "Rows": 26
+      },
+      {
+        "Dimension": "DimReservationStatus",
+        "Rows": 3
+      },
+      {
+        "Dimension": "DimLeadTime",
+        "Rows": 6
+      }
+    ],
+    "FirstDate": "2013-06-24",
+    "LastDate": "2017-09-14",
+    "OriginSample": [
+      {
+        "OriginKey": 0,
+        "CountryCode": "Unknown",
+        "CountryName": "Unknown",
+        "SourceRegion": "Unknown",
+        "MatchMethod": "Missing source code"
+      },
+      {
+        "OriginKey": 1,
+        "CountryCode": "ABW",
+        "CountryName": "Aruba",
+        "SourceRegion": "Latin America & Caribbean ",
+        "MatchMethod": "ISO3 exact"
+      },
+      {
+        "OriginKey": 2,
+        "CountryCode": "AGO",
+        "CountryName": "Angola",
+        "SourceRegion": "Sub-Saharan Africa ",
+        "MatchMethod": "ISO3 exact"
+      },
+      {
+        "OriginKey": 3,
+        "CountryCode": "AIA",
+        "CountryName": "AIA (unmapped)",
+        "SourceRegion": "Unmapped",
+        "MatchMethod": "Unmapped"
+      },
+      {
+        "OriginKey": 4,
+        "CountryCode": "ALB",
+        "CountryName": "Albania",
+        "SourceRegion": "Europe & Central Asia",
+        "MatchMethod": "ISO3 exact"
+      }
+    ]
+  }
+}

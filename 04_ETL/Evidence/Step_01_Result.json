@@ -1,0 +1,61 @@
+{
+  "script": "01_Create_Database.sql",
+  "started_at_utc": "2026-10-04T05:28:43.571188+00:00",
+  "finished_at_utc": "2026-10-04T05:28:44.541066+00:00",
+  "client": "Microsoft sqlcmd",
+  "actual_execution": true,
+  "status": "PASS",
+  "database_results": {
+    "DatabaseName": "TourismDWBI_SQL",
+    "SQLVersion": "17.0.4065.4",
+    "WarehouseTables": 15,
+    "TrustedForeignKeys": 14,
+    "Tables": [
+      {
+        "TableName": "DataQualityIssue"
+      },
+      {
+        "TableName": "DimBookingChannel"
+      },
+      {
+        "TableName": "DimDate"
+      },
+      {
+        "TableName": "DimGuestOrigin"
+      },
+      {
+        "TableName": "DimGuestProfile"
+      },
+      {
+        "TableName": "DimHotel"
+      },
+      {
+        "TableName": "DimLeadTime"
+      },
+      {
+        "TableName": "DimReservationStatus"
+      },
+      {
+        "TableName": "FactBooking"
+      },
+      {
+        "TableName": "MartMonthlyRevenue"
+      },
+      {
+        "TableName": "ReferenceSource"
+      },
+      {
+        "TableName": "RejectedBooking"
+      },
+      {
+        "TableName": "SourceSnapshot"
+      },
+      {
+        "TableName": "StagingBooking"
+      },
+      {
+        "TableName": "StagingCountry"
+      }
+    ]
+  }
+}

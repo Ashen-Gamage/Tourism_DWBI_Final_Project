@@ -1,0 +1,38 @@
+{
+  "script": "03_Profile_Source.sql",
+  "started_at_utc": "2026-10-04T05:33:34.917091+00:00",
+  "finished_at_utc": "2026-10-04T05:34:00.908770+00:00",
+  "client": "Microsoft sqlcmd",
+  "actual_execution": true,
+  "status": "PASS",
+  "database_results": {
+    "SourceRows": 119390,
+    "DistinctSourceValueRows": 87396,
+    "RepeatedObservationsRetained": 31994,
+    "MissingChildren": 4,
+    "Hotels": [
+      {
+        "Hotel": "City Hotel",
+        "Bookings": 79330
+      },
+      {
+        "Hotel": "Resort Hotel",
+        "Bookings": 40060
+      }
+    ],
+    "Outcomes": [
+      {
+        "Outcome": "Canceled",
+        "Bookings": 43017
+      },
+      {
+        "Outcome": "Check-Out",
+        "Bookings": 75166
+      },
+      {
+        "Outcome": "No-Show",
+        "Bookings": 1207
+      }
+    ]
+  }
+}

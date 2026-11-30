@@ -1,0 +1,90 @@
+{
+  "script": "07_Build_Data_Mart.sql",
+  "started_at_utc": "2026-10-04T05:41:05.540519+00:00",
+  "finished_at_utc": "2026-10-04T05:41:06.625253+00:00",
+  "client": "Microsoft sqlcmd",
+  "actual_execution": true,
+  "status": "PASS",
+  "database_results": {
+    "MonthlyMartRows": 667,
+    "ReconciledBookings": 119390,
+    "ReconciledCancellations": 44224,
+    "ReconciledCompletions": 75166,
+    "ReconciledCompletedValueCents": 2598697603,
+    "DetailRows": 119390,
+    "Sample": [
+      {
+        "YearMonth": "2015-07",
+        "HotelKey": 1,
+        "ChannelKey": 5,
+        "Bookings": 5,
+        "CancelledBookings": 1,
+        "CompletedBookings": 4,
+        "CompletedValueCents": 0
+      },
+      {
+        "YearMonth": "2015-07",
+        "HotelKey": 1,
+        "ChannelKey": 7,
+        "Bookings": 4,
+        "CancelledBookings": 0,
+        "CompletedBookings": 4,
+        "CompletedValueCents": 45500
+      },
+      {
+        "YearMonth": "2015-07",
+        "HotelKey": 1,
+        "ChannelKey": 10,
+        "Bookings": 23,
+        "CancelledBookings": 11,
+        "CompletedBookings": 12,
+        "CompletedValueCents": 0
+      },
+      {
+        "YearMonth": "2015-07",
+        "HotelKey": 1,
+        "ChannelKey": 16,
+        "Bookings": 913,
+        "CancelledBookings": 673,
+        "CompletedBookings": 240,
+        "CompletedValueCents": 3358087
+      },
+      {
+        "YearMonth": "2015-07",
+        "HotelKey": 1,
+        "ChannelKey": 20,
+        "Bookings": 252,
+        "CancelledBookings": 90,
+        "CompletedBookings": 162,
+        "CompletedValueCents": 3478491
+      },
+      {
+        "YearMonth": "2015-07",
+        "HotelKey": 1,
+        "ChannelKey": 24,
+        "Bookings": 201,
+        "CancelledBookings": 164,
+        "CompletedBookings": 37,
+        "CompletedValueCents": 1082491
+      },
+      {
+        "YearMonth": "2015-07",
+        "HotelKey": 2,
+        "ChannelKey": 4,
+        "Bookings": 1,
+        "CancelledBookings": 0,
+        "CompletedBookings": 1,
+        "CompletedValueCents": 0
+      },
+      {
+        "YearMonth": "2015-07",
+        "HotelKey": 2,
+        "ChannelKey": 6,
+        "Bookings": 22,
+        "CancelledBookings": 4,
+        "CompletedBookings": 18,
+        "CompletedValueCents": 376086
+      }
+    ]
+  }
+}

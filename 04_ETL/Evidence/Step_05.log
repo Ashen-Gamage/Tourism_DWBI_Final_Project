@@ -1,0 +1,72 @@
+Changed database context to 'TourismDWBI_SQL'.
+Changed language setting to us_english.
+EvidenceStep         DimensionTable       LoadedRows          
+-------------------- -------------------- --------------------
+05 DIMENSIONS LOADED DimDate                              1544
+05 DIMENSIONS LOADED DimHotel                                2
+05 DIMENSIONS LOADED DimGuestOrigin                        178
+05 DIMENSIONS LOADED DimGuestProfile                         8
+05 DIMENSIONS LOADED DimBookingChannel                      26
+05 DIMENSIONS LOADED DimReservationStatus                    3
+05 DIMENSIONS LOADED DimLeadTime                             6
+FirstDate  LastDate   CalendarDays        
+---------- ---------- --------------------
+2013-06-24 2017-09-14                 1544
+HotelKey    HotelCode        HotelLabel                                                       HotelType                        DestinationContext                                                                           
+                                    DestinationCountry                                                                                                              
+----------- ---------------- ---------------------------------------------------------------- -------------------------------- ---------------------------------------------------------------------------------------------
+----------------------------------- --------------------------------------------------------------------------------------------------------------------------------
+          1 H2               City Hotel                                                       City                             Lisbon                                                                                       
+                                    Portugal                                                                                                                        
+          2 H1               Resort Hotel                                                     Resort                           Algarve                                                                                      
+                                    Portugal                                                                                                                        
+OriginKey   CountryCode      CountryName                                                                                                                                                                                    
+                                                                  SourceRegion                                                                                                                     MatchMethod              
+                                       
+----------- ---------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------- -------------------------
+---------------------------------------
+          0 Unknown          Unknown                                                                                                                                                                                        
+                                                                  Unknown                                                                                                                          Missing source code      
+                                       
+          3 AIA              AIA (unmapped)                                                                                                                                                                                 
+                                                                  Unmapped                                                                                                                         Unmapped                 
+                                       
+         10 ATA              ATA (unmapped)                                                                                                                                                                                 
+                                                                  Unmapped                                                                                                                         Unmapped                 
+                                       
+         11 ATF              ATF (unmapped)                                                                                                                                                                                 
+                                                                  Unmapped                                                                                                                         Unmapped                 
+                                       
+         62 GGY              GGY (unmapped)                                                                                                                                                                                 
+                                                                  Unmapped                                                                                                                         Unmapped                 
+                                       
+         65 GLP              GLP (unmapped)                                                                                                                                                                                 
+                                                                  Unmapped                                                                                                                         Unmapped                 
+                                       
+         84 JEY              JEY (unmapped)                                                                                                                                                                                 
+                                                                  Unmapped                                                                                                                         Unmapped                 
+                                       
+        119 MYT              MYT (unmapped)                                                                                                                                                                                 
+                                                                  Unmapped                                                                                                                         Unmapped                 
+                                       
+        161 TMP              TMP (unmapped)                                                                                                                                                                                 
+                                                                  Unmapped                                                                                                                         Unmapped                 
+                                       
+        164 TWN              TWN (unmapped)                                                                                                                                                                                 
+                                                                  Unmapped                                                                                                                         Unmapped                 
+                                       
+        168 UMI              UMI (unmapped)                                                                                                                                                                                 
+                                                                  Unmapped                                                                                                                         Unmapped                 
+                                       
+          1 ABW              Aruba                                                                                                                                                                                          
+                                                                  Latin America & Caribbean                                                                                                        ISO3 exact               
+                                       
+LeadTimeKey LeadTimeBand                     BandSort    MinimumDays MaximumDays
+----------- -------------------------------- ----------- ----------- -----------
+          1 0–7 days                                   1           0           7
+          2 8–30 days                                  2           8          30
+          3 31–90 days                                 3          31          90
+          4 91–180 days                                4          91         180
+          5 181–365 days                               5         181         365
+          6 366+ days                                  6         366        NULL

@@ -1,0 +1,105 @@
+{
+  "script": "08_Validate_ETL.sql",
+  "started_at_utc": "2026-10-04T05:41:06.648799+00:00",
+  "finished_at_utc": "2026-10-04T05:41:22.191492+00:00",
+  "client": "Microsoft sqlcmd",
+  "actual_execution": true,
+  "status": "PASS",
+  "database_results": {
+    "ValidationChecks": 66,
+    "PassedChecks": 66,
+    "FailedChecks": 0,
+    "Results": [
+      {
+        "CheckName": "accepted_plus_rejected",
+        "ActualValue": 119390,
+        "ExpectedValue": 119390,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "accepted_rejected_overlap",
+        "ActualValue": 0,
+        "ExpectedValue": 0,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "booking_key_uniqueness",
+        "ActualValue": 119390,
+        "ExpectedValue": 119390,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "channel_dimension_count",
+        "ActualValue": 26,
+        "ExpectedValue": 26,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "completed_nights_scope_violations",
+        "ActualValue": 0,
+        "ExpectedValue": 0,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "completed_proxy_scope_violations",
+        "ActualValue": 0,
+        "ExpectedValue": 0,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "country_reference_count",
+        "ActualValue": 295,
+        "ExpectedValue": 295,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "database_constraint_violations",
+        "ActualValue": 0,
+        "ExpectedValue": 0,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "date_dimension_continuity",
+        "ActualValue": 1544,
+        "ExpectedValue": 1544,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "date_dimension_count",
+        "ActualValue": 1544,
+        "ExpectedValue": 1544,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "date_key_formula_violations",
+        "ActualValue": 0,
+        "ExpectedValue": 0,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "duplicate_quality_issues",
+        "ActualValue": 0,
+        "ExpectedValue": 0,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "eligible_nights_scope_violations",
+        "ActualValue": 0,
+        "ExpectedValue": 0,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "eligible_value_formula_violations",
+        "ActualValue": 0,
+        "ExpectedValue": 0,
+        "Result": "PASS"
+      },
+      {
+        "CheckName": "fact_booking_count",
+        "ActualValue": 119390,
+        "ExpectedValue": 119390,
+        "Result": "PASS"
+      }
+    ]
+  }
+}
