@@ -1,0 +1,14 @@
+{
+  "name": "TourismTheme",
+  "dataColors": [
+    "#087F8C",
+    "#3762A5",
+    "#ED9D43",
+    "#A25F94",
+    "#62A893",
+    "#D45D66"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#17243D",
+  "tableAccent": "#087F8C"
+}

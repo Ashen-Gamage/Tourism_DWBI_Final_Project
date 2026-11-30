@@ -1,0 +1,44 @@
+Total Bookings =
+SUM(FactBooking[BookingCount])
+
+Cancelled Bookings =
+SUM(FactBooking[CancelledFlag])
+
+Completed Bookings =
+SUM(FactBooking[IsCompleted])
+
+No Shows =
+SUM(FactBooking[IsNoShow])
+
+Cancelled Status Bookings =
+[Cancelled Bookings] - [No Shows]
+
+Cancellation Rate =
+DIVIDE([Cancelled Bookings], [Total Bookings])
+
+Average Stay Nights =
+DIVIDE(SUM(FactBooking[StayNights]), [Total Bookings])
+
+Average Lead Time Days =
+DIVIDE(SUM(FactBooking[LeadTimeDays]), [Total Bookings])
+
+Estimated Booking Value =
+DIVIDE(SUM(FactBooking[EstimatedValueCents]), 100)
+
+Completed Stay Value Proxy =
+DIVIDE(SUM(FactBooking[CompletedValueCents]), 100)
+
+Value Eligible Bookings =
+SUM(FactBooking[IsValueEligible])
+
+Value Excluded Bookings =
+[Total Bookings] - [Value Eligible Bookings]
+
+Weighted ADR Proxy =
+DIVIDE(SUM(FactBooking[EstimatedValueCents]), 100 * SUM(FactBooking[EligibleNights]))
+
+Flagged Bookings =
+SUM(FactBooking[HasQualityFlag])
+
+Jan Aug Bookings =
+CALCULATE([Total Bookings], KEEPFILTERS(DimDate[MonthNumber] <= 8), KEEPFILTERS(DimDate[Year] >= 2016))

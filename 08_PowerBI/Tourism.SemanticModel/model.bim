@@ -1,0 +1,905 @@
+{
+  "name": "TourismBookingModel",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "DimDate",
+        "columns": [
+          {
+            "name": "DateKey",
+            "dataType": "int64",
+            "sourceColumn": "DateKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "FullDate",
+            "dataType": "dateTime",
+            "sourceColumn": "FullDate",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quarter",
+            "dataType": "string",
+            "sourceColumn": "Quarter",
+            "summarizeBy": "none",
+            "sortByColumn": "QuarterNumber"
+          },
+          {
+            "name": "QuarterNumber",
+            "dataType": "int64",
+            "sourceColumn": "QuarterNumber",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthNumber",
+            "dataType": "int64",
+            "sourceColumn": "MonthNumber",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthName",
+            "dataType": "string",
+            "sourceColumn": "MonthName",
+            "summarizeBy": "none",
+            "sortByColumn": "MonthNumber"
+          },
+          {
+            "name": "YearMonth",
+            "dataType": "string",
+            "sourceColumn": "YearMonth",
+            "summarizeBy": "none",
+            "sortByColumn": "YearMonthSort"
+          },
+          {
+            "name": "YearMonthSort",
+            "dataType": "int64",
+            "sourceColumn": "YearMonthSort",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DayOfMonth",
+            "dataType": "int64",
+            "sourceColumn": "DayOfMonth",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ISOWeek",
+            "dataType": "int64",
+            "sourceColumn": "ISOWeek",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DayName",
+            "dataType": "string",
+            "sourceColumn": "DayName",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "IsWeekend",
+            "dataType": "int64",
+            "sourceColumn": "IsWeekend",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimDate",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(ServerName, DatabaseName, [CreateNavigationProperties=false]),",
+                "    SQLTable = Source{[Schema=\"dbo\", Item=\"DimDate\"]}[Data],",
+                "    Typed = Table.TransformColumnTypes(SQLTable, {{\"DateKey\", Int64.Type}, {\"FullDate\", type date}, {\"Year\", Int64.Type}, {\"Quarter\", type text}, {\"QuarterNumber\", Int64.Type}, {\"MonthNumber\", Int64.Type}, {\"MonthName\", type text}, {\"YearMonth\", type text}, {\"YearMonthSort\", Int64.Type}, {\"DayOfMonth\", Int64.Type}, {\"ISOWeek\", Int64.Type}, {\"DayName\", type text}, {\"IsWeekend\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Calendar",
+            "levels": [
+              {
+                "name": "Year",
+                "ordinal": 0,
+                "column": "Year"
+              },
+              {
+                "name": "Quarter",
+                "ordinal": 1,
+                "column": "Quarter"
+              },
+              {
+                "name": "Month",
+                "ordinal": 2,
+                "column": "MonthName"
+              },
+              {
+                "name": "Day",
+                "ordinal": 3,
+                "column": "FullDate"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DimHotel",
+        "columns": [
+          {
+            "name": "HotelKey",
+            "dataType": "int64",
+            "sourceColumn": "HotelKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "HotelCode",
+            "dataType": "string",
+            "sourceColumn": "HotelCode",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "HotelLabel",
+            "dataType": "string",
+            "sourceColumn": "HotelLabel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "HotelType",
+            "dataType": "string",
+            "sourceColumn": "HotelType",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DestinationContext",
+            "dataType": "string",
+            "sourceColumn": "DestinationContext",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DestinationCountry",
+            "dataType": "string",
+            "sourceColumn": "DestinationCountry",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimHotel",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(ServerName, DatabaseName, [CreateNavigationProperties=false]),",
+                "    SQLTable = Source{[Schema=\"dbo\", Item=\"DimHotel\"]}[Data],",
+                "    Typed = Table.TransformColumnTypes(SQLTable, {{\"HotelKey\", Int64.Type}, {\"HotelCode\", type text}, {\"HotelLabel\", type text}, {\"HotelType\", type text}, {\"DestinationContext\", type text}, {\"DestinationCountry\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "DimGuestOrigin",
+        "columns": [
+          {
+            "name": "OriginKey",
+            "dataType": "int64",
+            "sourceColumn": "OriginKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "CountryCode",
+            "dataType": "string",
+            "sourceColumn": "CountryCode",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CountryName",
+            "dataType": "string",
+            "sourceColumn": "CountryName",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SourceRegion",
+            "dataType": "string",
+            "sourceColumn": "SourceRegion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MatchMethod",
+            "dataType": "string",
+            "sourceColumn": "MatchMethod",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimGuestOrigin",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(ServerName, DatabaseName, [CreateNavigationProperties=false]),",
+                "    SQLTable = Source{[Schema=\"dbo\", Item=\"DimGuestOrigin\"]}[Data],",
+                "    Typed = Table.TransformColumnTypes(SQLTable, {{\"OriginKey\", Int64.Type}, {\"CountryCode\", type text}, {\"CountryName\", type text}, {\"SourceRegion\", type text}, {\"MatchMethod\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Origin Geography",
+            "levels": [
+              {
+                "name": "Region",
+                "ordinal": 0,
+                "column": "SourceRegion"
+              },
+              {
+                "name": "Country",
+                "ordinal": 1,
+                "column": "CountryName"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DimGuestProfile",
+        "columns": [
+          {
+            "name": "GuestProfileKey",
+            "dataType": "int64",
+            "sourceColumn": "GuestProfileKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "CustomerType",
+            "dataType": "string",
+            "sourceColumn": "CustomerType",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "IsRepeatedGuest",
+            "dataType": "int64",
+            "sourceColumn": "IsRepeatedGuest",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "GuestHistory",
+            "dataType": "string",
+            "sourceColumn": "GuestHistory",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimGuestProfile",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(ServerName, DatabaseName, [CreateNavigationProperties=false]),",
+                "    SQLTable = Source{[Schema=\"dbo\", Item=\"DimGuestProfile\"]}[Data],",
+                "    Typed = Table.TransformColumnTypes(SQLTable, {{\"GuestProfileKey\", Int64.Type}, {\"CustomerType\", type text}, {\"IsRepeatedGuest\", Int64.Type}, {\"GuestHistory\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "DimBookingChannel",
+        "columns": [
+          {
+            "name": "ChannelKey",
+            "dataType": "int64",
+            "sourceColumn": "ChannelKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "MarketSegment",
+            "dataType": "string",
+            "sourceColumn": "MarketSegment",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DistributionChannel",
+            "dataType": "string",
+            "sourceColumn": "DistributionChannel",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimBookingChannel",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(ServerName, DatabaseName, [CreateNavigationProperties=false]),",
+                "    SQLTable = Source{[Schema=\"dbo\", Item=\"DimBookingChannel\"]}[Data],",
+                "    Typed = Table.TransformColumnTypes(SQLTable, {{\"ChannelKey\", Int64.Type}, {\"MarketSegment\", type text}, {\"DistributionChannel\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "DimReservationStatus",
+        "columns": [
+          {
+            "name": "StatusKey",
+            "dataType": "int64",
+            "sourceColumn": "StatusKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "ReservationStatus",
+            "dataType": "string",
+            "sourceColumn": "ReservationStatus",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimReservationStatus",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(ServerName, DatabaseName, [CreateNavigationProperties=false]),",
+                "    SQLTable = Source{[Schema=\"dbo\", Item=\"DimReservationStatus\"]}[Data],",
+                "    Typed = Table.TransformColumnTypes(SQLTable, {{\"StatusKey\", Int64.Type}, {\"ReservationStatus\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "DimLeadTime",
+        "columns": [
+          {
+            "name": "LeadTimeKey",
+            "dataType": "int64",
+            "sourceColumn": "LeadTimeKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "LeadTimeBand",
+            "dataType": "string",
+            "sourceColumn": "LeadTimeBand",
+            "summarizeBy": "none",
+            "sortByColumn": "BandSort"
+          },
+          {
+            "name": "BandSort",
+            "dataType": "int64",
+            "sourceColumn": "BandSort",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MinimumDays",
+            "dataType": "int64",
+            "sourceColumn": "MinimumDays",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MaximumDays",
+            "dataType": "int64",
+            "sourceColumn": "MaximumDays",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimLeadTime",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(ServerName, DatabaseName, [CreateNavigationProperties=false]),",
+                "    SQLTable = Source{[Schema=\"dbo\", Item=\"DimLeadTime\"]}[Data],",
+                "    Typed = Table.TransformColumnTypes(SQLTable, {{\"LeadTimeKey\", Int64.Type}, {\"LeadTimeBand\", type text}, {\"BandSort\", Int64.Type}, {\"MinimumDays\", Int64.Type}, {\"MaximumDays\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "FactBooking",
+        "columns": [
+          {
+            "name": "BookingKey",
+            "dataType": "int64",
+            "sourceColumn": "BookingKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "ArrivalDateKey",
+            "dataType": "int64",
+            "sourceColumn": "ArrivalDateKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "InferredBookingDateKey",
+            "dataType": "int64",
+            "sourceColumn": "InferredBookingDateKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "StatusDateKey",
+            "dataType": "int64",
+            "sourceColumn": "StatusDateKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "HotelKey",
+            "dataType": "int64",
+            "sourceColumn": "HotelKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "OriginKey",
+            "dataType": "int64",
+            "sourceColumn": "OriginKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "GuestProfileKey",
+            "dataType": "int64",
+            "sourceColumn": "GuestProfileKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "ChannelKey",
+            "dataType": "int64",
+            "sourceColumn": "ChannelKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "StatusKey",
+            "dataType": "int64",
+            "sourceColumn": "StatusKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "LeadTimeKey",
+            "dataType": "int64",
+            "sourceColumn": "LeadTimeKey",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "BookingCount",
+            "dataType": "int64",
+            "sourceColumn": "BookingCount",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "CancelledFlag",
+            "dataType": "int64",
+            "sourceColumn": "CancelledFlag",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "IsCompleted",
+            "dataType": "int64",
+            "sourceColumn": "IsCompleted",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "IsNoShow",
+            "dataType": "int64",
+            "sourceColumn": "IsNoShow",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "StayNights",
+            "dataType": "int64",
+            "sourceColumn": "StayNights",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "LeadTimeDays",
+            "dataType": "int64",
+            "sourceColumn": "LeadTimeDays",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "GuestInstances",
+            "dataType": "int64",
+            "sourceColumn": "GuestInstances",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "ADRCents",
+            "dataType": "int64",
+            "sourceColumn": "ADRCents",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "IsValueEligible",
+            "dataType": "int64",
+            "sourceColumn": "IsValueEligible",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "EstimatedValueCents",
+            "dataType": "int64",
+            "sourceColumn": "EstimatedValueCents",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "CompletedValueCents",
+            "dataType": "int64",
+            "sourceColumn": "CompletedValueCents",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "EligibleNights",
+            "dataType": "int64",
+            "sourceColumn": "EligibleNights",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "CompletedNights",
+            "dataType": "int64",
+            "sourceColumn": "CompletedNights",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "HasQualityFlag",
+            "dataType": "int64",
+            "sourceColumn": "HasQualityFlag",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "HighADR",
+            "dataType": "int64",
+            "sourceColumn": "HighADR",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactBooking",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(ServerName, DatabaseName, [CreateNavigationProperties=false]),",
+                "    SQLTable = Source{[Schema=\"dbo\", Item=\"MartBookingDetail\"]}[Data],",
+                "    Typed = Table.TransformColumnTypes(SQLTable, {{\"BookingKey\", Int64.Type}, {\"ArrivalDateKey\", Int64.Type}, {\"InferredBookingDateKey\", Int64.Type}, {\"StatusDateKey\", Int64.Type}, {\"HotelKey\", Int64.Type}, {\"OriginKey\", Int64.Type}, {\"GuestProfileKey\", Int64.Type}, {\"ChannelKey\", Int64.Type}, {\"StatusKey\", Int64.Type}, {\"LeadTimeKey\", Int64.Type}, {\"BookingCount\", Int64.Type}, {\"CancelledFlag\", Int64.Type}, {\"IsCompleted\", Int64.Type}, {\"IsNoShow\", Int64.Type}, {\"StayNights\", Int64.Type}, {\"LeadTimeDays\", Int64.Type}, {\"GuestInstances\", Int64.Type}, {\"ADRCents\", Int64.Type}, {\"IsValueEligible\", Int64.Type}, {\"EstimatedValueCents\", Int64.Type}, {\"CompletedValueCents\", Int64.Type}, {\"EligibleNights\", Int64.Type}, {\"CompletedNights\", Int64.Type}, {\"HasQualityFlag\", Int64.Type}, {\"HighADR\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Bookings",
+            "expression": "SUM(FactBooking[BookingCount])",
+            "formatString": "#,0",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "Cancelled Bookings",
+            "expression": "SUM(FactBooking[CancelledFlag])",
+            "formatString": "#,0",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "Completed Bookings",
+            "expression": "SUM(FactBooking[IsCompleted])",
+            "formatString": "#,0",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "No Shows",
+            "expression": "SUM(FactBooking[IsNoShow])",
+            "formatString": "#,0",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "Cancelled Status Bookings",
+            "expression": "[Cancelled Bookings] - [No Shows]",
+            "formatString": "#,0",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "Cancellation Rate",
+            "expression": "DIVIDE([Cancelled Bookings], [Total Bookings])",
+            "formatString": "0.00%",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "Average Stay Nights",
+            "expression": "DIVIDE(SUM(FactBooking[StayNights]), [Total Bookings])",
+            "formatString": "0.00",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "Average Lead Time Days",
+            "expression": "DIVIDE(SUM(FactBooking[LeadTimeDays]), [Total Bookings])",
+            "formatString": "0.0",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "Estimated Booking Value",
+            "expression": "DIVIDE(SUM(FactBooking[EstimatedValueCents]), 100)",
+            "formatString": "#,0.00",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "Completed Stay Value Proxy",
+            "expression": "DIVIDE(SUM(FactBooking[CompletedValueCents]), 100)",
+            "formatString": "#,0.00",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "Value Eligible Bookings",
+            "expression": "SUM(FactBooking[IsValueEligible])",
+            "formatString": "#,0",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "Value Excluded Bookings",
+            "expression": "[Total Bookings] - [Value Eligible Bookings]",
+            "formatString": "#,0",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "Weighted ADR Proxy",
+            "expression": "DIVIDE(SUM(FactBooking[EstimatedValueCents]), 100 * SUM(FactBooking[EligibleNights]))",
+            "formatString": "0.00",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "Flagged Bookings",
+            "expression": "SUM(FactBooking[HasQualityFlag])",
+            "formatString": "#,0",
+            "displayFolder": "Booking analytics"
+          },
+          {
+            "name": "Jan Aug Bookings",
+            "expression": "CALCULATE([Total Bookings], KEEPFILTERS(DimDate[MonthNumber] <= 8), KEEPFILTERS(DimDate[Year] >= 2016))",
+            "formatString": "#,0",
+            "displayFolder": "Booking analytics"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "Rel_ArrivalDateKey",
+        "fromTable": "FactBooking",
+        "fromColumn": "ArrivalDateKey",
+        "toTable": "DimDate",
+        "toColumn": "DateKey",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "Rel_InferredBookingDateKey",
+        "fromTable": "FactBooking",
+        "fromColumn": "InferredBookingDateKey",
+        "toTable": "DimDate",
+        "toColumn": "DateKey",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "Rel_StatusDateKey",
+        "fromTable": "FactBooking",
+        "fromColumn": "StatusDateKey",
+        "toTable": "DimDate",
+        "toColumn": "DateKey",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "Rel_HotelKey",
+        "fromTable": "FactBooking",
+        "fromColumn": "HotelKey",
+        "toTable": "DimHotel",
+        "toColumn": "HotelKey",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "Rel_OriginKey",
+        "fromTable": "FactBooking",
+        "fromColumn": "OriginKey",
+        "toTable": "DimGuestOrigin",
+        "toColumn": "OriginKey",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "Rel_GuestProfileKey",
+        "fromTable": "FactBooking",
+        "fromColumn": "GuestProfileKey",
+        "toTable": "DimGuestProfile",
+        "toColumn": "GuestProfileKey",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "Rel_ChannelKey",
+        "fromTable": "FactBooking",
+        "fromColumn": "ChannelKey",
+        "toTable": "DimBookingChannel",
+        "toColumn": "ChannelKey",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "Rel_StatusKey",
+        "fromTable": "FactBooking",
+        "fromColumn": "StatusKey",
+        "toTable": "DimReservationStatus",
+        "toColumn": "StatusKey",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "Rel_LeadTimeKey",
+        "fromTable": "FactBooking",
+        "fromColumn": "LeadTimeKey",
+        "toTable": "DimLeadTime",
+        "toColumn": "LeadTimeKey",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      }
+    ],
+    "expressions": [
+      {
+        "name": "ServerName",
+        "kind": "m",
+        "expression": "\"localhost\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+      },
+      {
+        "name": "DatabaseName",
+        "kind": "m",
+        "expression": "\"TourismDWBI_SQL\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+      }
+    ],
+    "discourageImplicitMeasures": true,
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"ServerName\", \"DatabaseName\", \"DimDate\", \"DimHotel\", \"DimGuestOrigin\", \"DimGuestProfile\", \"DimBookingChannel\", \"DimReservationStatus\", \"DimLeadTime\", \"FactBooking\"]"
+      }
+    ]
+  }
+}

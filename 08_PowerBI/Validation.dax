@@ -1,0 +1,20 @@
+// Run each EVALUATE block separately in Power BI DAX Query View after Refresh.
+// Expected: 119390, 75166, 44224, 0.370415..., 3.427..., 25986976.03
+EVALUATE
+ROW("Bookings", [Total Bookings],
+    "Completed", [Completed Bookings],
+    "Cancelled", [Cancelled Bookings],
+    "CancellationRate", [Cancellation Rate],
+    "AverageStay", [Average Stay Nights],
+    "CompletedValueProxy", [Completed Stay Value Proxy])
+
+// Expected City 79330 / 33102; Resort 40060 / 11122.
+EVALUATE
+SUMMARIZECOLUMNS(DimHotel[HotelLabel],
+    "Bookings", [Total Bookings],
+    "Cancelled", [Cancelled Bookings],
+    "Rate", [Cancellation Rate])
+
+// Expected comparable bookings: 2016 36796; 2017 40687.
+EVALUATE
+SUMMARIZECOLUMNS(DimDate[Year], "JanAugBookings", [Jan Aug Bookings])
